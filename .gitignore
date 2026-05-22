@@ -1,0 +1,33 @@
+# Build & Dist
+build/
+dist/
+*.exe
+*.spec
+
+# Output directories
+output_test/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+nul
+
+# WorkBuddy local config (not part of your project)
+.codebuddy/
+
+# Test outputs (keep test source code, but exclude generated outputs)
+# test/ directory is kept, but large generated files can be excluded later if needed
