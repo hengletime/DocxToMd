@@ -1,0 +1,22 @@
+# DocxToMd 依赖清单
+# 安装方式：pip install -r requirements.txt
+
+# ── 运行时必需 ──────────────────────────────────────
+python-docx>=0.8.11
+lxml>=4.9.0
+
+# ── 运行时可选（增强功能）───────────────────────────
+# Pillow: 图片格式兼容性增强（推荐安装）
+Pillow>=9.0.0
+# tkinterdnd2: GUI 拖拽文件支持
+tkinterdnd2>=0.3.0
+
+# ── .doc 格式 COM 转换（可选，二选一）───────────────
+# comtypes: .doc → .docx via COM (备选方案)
+# pywin32: .doc → .docx via COM (另一备选方案)
+# 注：至少需要 Microsoft Word / WPS Office / LibreOffice 其中之一
+
+# ── 构建时依赖（仅打包 exe 时需要）──────────────────
+# PyInstaller: 打包为单文件可执行程序
+# 安装：pip install pyinstaller>=5.13.0
+pyinstaller>=5.13.0
